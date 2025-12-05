@@ -1,0 +1,7 @@
+# Ignorar carpetas de compilados de Eclipse
+bin/
+*.class
+
+# Ignorar archivos temporales
+*.log
+.metadata/
